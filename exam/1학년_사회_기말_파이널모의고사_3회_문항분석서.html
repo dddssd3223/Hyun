@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>기말 파이널 모의고사 3회 문항 분석서</title>
+<style>
+  @page { size: A4; margin: 16mm 14mm 16mm;
+    @top-right { content: "SEL입시연구소"; font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 9pt; }
+    @bottom-left { content: "ⓒ SEL입시연구소 · 무단 복제 및 배포 금지"; font-family: 'NanumGothic', sans-serif; font-size: 8pt; }
+    @bottom-right { content: counter(page) " / " counter(pages); font-family: 'NanumGothic', sans-serif; font-size: 8.5pt; } }
+  .keep { break-inside: avoid; page-break-inside: avoid; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  .brand { text-align: center; font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 11pt; letter-spacing: 2px; margin-bottom: 1.5mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Nanum Gothic', 'NanumGothic', sans-serif; font-size: 9.6pt; line-height: 1.55; color: #000; background: #fff; }
+  .hd { font-family: 'NanumMyeongjo', serif; }
+  h1 { font-family: 'NanumMyeongjo', serif; font-size: 18pt; text-align: center; margin: 0 0 1mm; font-weight: 800; }
+  .sub { text-align: center; margin-bottom: 5mm; }
+  h2 { font-family: 'NanumMyeongjo', serif; font-size: 12pt; margin: 6mm 0 2.5mm; padding: 1mm 2mm; border-left: 4px solid #000; background: #eee; font-weight: 800; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #000; padding: 1mm 1.6mm; vertical-align: middle; }
+  th { background: #e8e8e8; font-weight: 700; text-align: center; }
+  td.c { text-align: center; }
+  .note { font-size: 8.8pt; margin-top: 1.5mm; }
+  .q { border: 1.3px solid #000; margin: 0 0 4mm; page-break-inside: avoid; }
+  .qh { display: flex; align-items: center; border-bottom: 1px solid #000; background: #f0f0f0; }
+  .qh .no { width: 16mm; text-align: center; font-weight: 800; font-size: 12pt; border-right: 1px solid #000; padding: 1mm 0; font-family: 'NanumMyeongjo', serif; }
+  .qh .meta { flex: 1; padding: 1mm 2mm; }
+  .qh .ans { width: 22mm; text-align: center; border-left: 1px solid #000; padding: 1mm 0; font-weight: 700; }
+  .tag { display: inline-block; border: 1px solid #000; padding: 0 1.4mm; margin-right: 1mm; font-size: 8.6pt; line-height: 1.5; }
+  .tag.k { background: #000; color: #fff; }
+  .qb { padding: 1.6mm 2.4mm; }
+  .row { display: flex; gap: 2mm; margin: 0.6mm 0; }
+  .row .k { flex: none; width: 20mm; font-weight: 700; white-space: nowrap; }
+  .row .v { flex: 1; }
+  ul { margin: 0; padding-left: 4.5mm; }
+  li { margin: 0.2mm 0; }
+  .cmp td { vertical-align: top; }
+  .chk td { height: 13mm; }
+  .pb { page-break-before: always; }
+
+  @font-face { font-family: 'SeongSil'; src: local('나눔손글씨 성실체'), local('Nanum SeongSirCe'), url('fonts/NanumSeongSirCe.ttf') format('truetype'); }
+  .qwrap { break-inside: avoid; page-break-inside: avoid; margin-bottom: 5mm; }
+  .qwrap .q { margin-bottom: 0; }
+  .qwrap .qb { padding-bottom: 6.5mm; }
+  .memo { position: relative; margin: -4.5mm 2mm 0 26mm; padding: 3.2mm 4mm 2.6mm 4mm; background: #fff3a6; box-shadow: 1.2px 2px 3px rgba(0,0,0,.28); font-family: 'SeongSil', cursive; font-size: 15pt; line-height: 1.22; color: #1d2a6b; transform: rotate(-0.8deg); }
+  .qwrap:nth-of-type(even) .memo { background: #dff2ff; transform: rotate(0.7deg); margin-left: 18mm; margin-right: 8mm; }
+  .qwrap:nth-of-type(3n) .memo { background: #ffe0ea; }
+  .memo::before { content: ""; position: absolute; top: -2.6mm; left: 50%; width: 22mm; height: 5mm; margin-left: -11mm; background: rgba(210,210,200,.75); transform: rotate(-2deg); }
+  .memo .who { display: inline-block; font-size: 15.5pt; margin-right: 1.5mm; color: #c0392b; }
+  .memo .who::after { content: " :"; }
+  .memo::after { content: ""; position: absolute; left: -3.2mm; top: 4.5mm; border-style: solid; border-width: 2.2mm 3.2mm 2.2mm 0; border-color: transparent #fff3a6 transparent transparent; }
+  .qwrap:nth-of-type(even) .memo::after { border-right-color: #dff2ff; }
+  .qwrap:nth-of-type(3n) .memo::after { border-right-color: #ffe0ea; }
+
+  .profile { display: grid; grid-template-columns: 78mm 1fr; column-gap: 8mm; align-items: start; padding-top: 6mm; }
+  .pf-photo { border: 1.4px solid #000; background: linear-gradient(#eef3f8, #fff); height: 124mm; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; }
+  .pf-photo img { width: 100%; display: block; }
+  .pf-org { font-family: 'NanumMyeongjo', serif; font-weight: 800; letter-spacing: 2px; font-size: 10.5pt; color: #444; margin-top: 4mm; }
+  .pf-name { font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 30pt; line-height: 1.2; margin: 1mm 0 0; }
+  .pf-name span { font-size: 18pt; color: #c0392b; }
+  .pf-role { font-weight: 700; font-size: 11pt; padding-bottom: 3mm; border-bottom: 2px solid #000; margin-bottom: 4mm; }
+  .pf-sec { display: inline-block; background: #000; color: #fff; font-weight: 700; padding: 0.4mm 3mm; margin: 2mm 0 1.5mm; font-size: 9.6pt; }
+  .pf-list { list-style: none; padding: 0; margin: 0 0 1.5mm; font-size: 9.8pt; line-height: 1.62; }
+  .pf-list li::before { content: "· "; font-weight: 700; }
+  .fill { color: #c0392b; font-size: 8.6pt; }
+  .pf-memo { grid-column: 1 / 3; position: relative; margin: 10mm 10mm 0; padding: 6mm 7mm 5mm; background: #fff3a6; box-shadow: 1.5px 2.5px 4px rgba(0,0,0,.3); font-family: 'SeongSil', cursive; font-size: 18pt; line-height: 1.35; color: #1d2a6b; transform: rotate(-1deg); }
+  .pf-memo::before { content: ""; position: absolute; top: -3mm; left: 50%; width: 30mm; height: 6mm; margin-left: -15mm; background: rgba(210,210,200,.75); transform: rotate(2deg); }
+  .pf-memo .sig { text-align: right; color: #c0392b; margin-top: 2mm; }
+  .board { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm 6mm; padding: 3mm 2mm 0; }
+  .note { position: relative; padding: 4mm 4.5mm 3mm; box-shadow: 1.3px 2.2px 3.5px rgba(0,0,0,.28); break-inside: avoid; }
+  .note::before { content: ""; position: absolute; top: -2.6mm; left: 50%; width: 20mm; height: 5mm; margin-left: -10mm; background: rgba(210,210,200,.75); transform: rotate(-2deg); }
+  .note.n0 { background: #fff3a6; transform: rotate(-1deg); }
+  .note.n1 { background: #dff2ff; transform: rotate(0.8deg); }
+  .note.n2 { background: #ffe0ea; transform: rotate(-0.5deg); }
+  .nt { font-weight: 800; font-size: 10.6pt; border-bottom: 1.5px dashed rgba(0,0,0,.45); padding-bottom: 1.2mm; margin-bottom: 1.6mm; display: flex; justify-content: space-between; }
+  .nq { font-weight: 400; font-size: 8.6pt; background: #fff; border: 1px solid #000; border-radius: 3mm; padding: 0 2mm; }
+  .nb { font-family: 'SeongSil', cursive; font-size: 14pt; line-height: 1.25; color: #1d2a6b; }
+  .nb u { text-decoration-color: #c0392b; text-decoration-thickness: 1.5px; }
+  .pf-guide { grid-column: 1 / 3; margin: 10mm 2mm 0; border: 1.4px solid #000; padding: 3mm 5mm 3.5mm; }
+  .pg-t { font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 12pt; margin-bottom: 1.5mm; }
+  .pf-guide ol { margin: 0; padding-left: 5mm; line-height: 1.9; font-size: 10pt; }
+  .pf-guide b { display: inline-block; min-width: 32mm; }
+
+  @page cover { margin: 0; @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+  @page blank { @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+  .cover { page: cover; position: relative; width: 210mm; height: 297mm; overflow: hidden; background: #f6f3ea; break-after: page; }
+  .cv-top { background: #1d2a6b; color: #fff; padding: 12mm 16mm 9mm; }
+  .cv-brand { font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 20pt; letter-spacing: 4px; }
+  .cv-tag { margin-top: 2mm; font-size: 11pt; opacity: .9; }
+  .cv-main { position: absolute; left: 16mm; top: 58mm; width: 104mm; z-index: 2; }
+  .cv-kicker { display: inline-block; background: #1d2a6b; color: #fff; font-size: 10pt; font-weight: 700; padding: 1mm 3mm; }
+  .cv-title { font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 40pt; line-height: 1.18; margin-top: 6mm; color: #111; }
+  .cv-title small { font-size: 16pt; vertical-align: middle; background: #c0392b; color: #fff; padding: 0.5mm 2.5mm; margin-left: 2mm; font-family: 'NanumGothic', sans-serif; }
+  .cv-title span { font-size: 46pt; color: #1d2a6b; background: linear-gradient(transparent 62%, #ffd84d 62%); }
+  .cv-line { width: 30mm; height: 2.4mm; background: #c0392b; margin: 8mm 0 7mm; }
+  .cv-pts { list-style: none; padding: 0; margin: 0; font-size: 11.6pt; line-height: 2.1; font-weight: 700; }
+  .cv-pts li::before { content: "✓ "; color: #c0392b; }
+  .cv-memo { position: relative; display: inline-block; margin-top: 14mm; padding: 6mm 8mm 5mm; background: #fff3a6; box-shadow: 1.5px 3px 5px rgba(0,0,0,.3); font-family: 'SeongSil', cursive; font-size: 22pt; line-height: 1.25; color: #1d2a6b; transform: rotate(-3deg); }
+  .cv-memo::before { content: ""; position: absolute; top: -3mm; left: 50%; width: 26mm; height: 6mm; margin-left: -13mm; background: rgba(210,210,200,.8); transform: rotate(3deg); }
+  .cv-photo { position: absolute; right: -6mm; bottom: 18mm; width: 118mm; z-index: 1; }
+  .cv-photo img { width: 100%; display: block; }
+  .cv-bottom { position: absolute; left: 0; right: 0; bottom: 0; height: 18mm; background: #1d2a6b; color: #fff; padding: 6mm 16mm 0; font-size: 11pt; z-index: 3; }
+  .cv-bottom b { font-family: 'NanumMyeongjo', serif; font-size: 14pt; }
+  .cv-bottom span { float: right; font-size: 9pt; opacity: .85; margin-top: 1.5mm; }
+  .profile { break-after: page; }
+  .blankpage { page: blank; height: 1px; break-after: page; }
+
+  .diff { break-after: page; }
+  .df-memo { position: relative; margin: 5mm 6mm 6mm; padding: 6mm 7mm 4.5mm; background: #fff3a6; box-shadow: 1.5px 2.5px 4px rgba(0,0,0,.3); font-family: 'SeongSil', cursive; font-size: 16.5pt; line-height: 1.35; color: #1d2a6b; transform: rotate(-0.8deg); }
+  .df-memo::before { content: ""; position: absolute; top: -3mm; left: 50%; width: 28mm; height: 6mm; margin-left: -14mm; background: rgba(210,210,200,.75); transform: rotate(2deg); }
+  .df-memo u { text-decoration-color: #c0392b; }
+  .df-memo .sig { text-align: right; color: #c0392b; margin-top: 1mm; }
+  .df-tbl { margin: 0 0 6mm; }
+  .df-tbl td { text-align: center; }
+  .band { border: 1.3px solid #000; margin-bottom: 4.5mm; break-inside: avoid; }
+  .bh { display: flex; align-items: stretch; border-bottom: 1px solid #000; }
+  .sc { flex: none; width: 30mm; color: #fff; font-weight: 800; font-size: 11.5pt; text-align: center; padding: 1.6mm 0; }
+  .bt { flex: 1; padding: 1.6mm 3mm; font-weight: 800; font-size: 11pt; }
+  .b1 .sc { background: #1d2a6b; } .b1 .bh { background: #e8ecf7; }
+  .b2 .sc { background: #2f7a5c; } .b2 .bh { background: #e4f3ec; }
+  .b3 .sc { background: #d98a1c; } .b3 .bh { background: #fdf0dc; }
+  .b4 .sc { background: #c0392b; } .b4 .bh { background: #fbe5e2; }
+  .bb { padding: 2.4mm 3.5mm 2.8mm; font-family: 'SeongSil', cursive; font-size: 14.5pt; line-height: 1.33; color: #1d2a6b; }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="cv-top">
+    <div class="cv-brand">SEL입시연구소</div>
+    <div class="cv-tag">목일중학교 1학년 · 2026학년도 2학기 기말고사 대비 모의고사</div>
+  </div>
+  <div class="cv-main">
+    <div class="cv-kicker">사회 ① Ⅺ~Ⅻ단원 · 교과서 201~237쪽</div>
+    <div class="cv-title">중1 사회 <small>기말 3회</small><br><span>문항 분석서</span></div>
+    <div class="cv-line"></div>
+    <ul class="cv-pts">
+      <li>30문항 교과서 출처(쪽) 완벽 정리</li>
+      <li>정답 근거 + 오답 피하기</li>
+      <li>꼭 구별해야 할 개념 메모 노트</li>
+      <li>이석준쌤의 한마디 예시 해설</li>
+    </ul>
+    <div class="cv-memo">오늘 틀린 문제가<br>기말고사 점수!</div>
+  </div>
+  <div class="cv-photo"><img src="img/teacher.webp" alt="이석준 선생님"></div>
+  <div class="cv-bottom"><b>이석준 T</b>&nbsp; SEL입시연구소 사회과 담당<span>ⓒ SEL입시연구소</span></div>
+</div>
+<div class="profile">
+  <div class="pf-photo"><img src="img/teacher.webp" alt="이석준 선생님"></div>
+  <div class="pf-info">
+    <div class="pf-org">SEL입시연구소 사회과</div>
+    <div class="pf-name">이석준 <span>T</span></div>
+    <div class="pf-role">SEL입시연구소 사회과 담당</div>
+    <div class="pf-sec">약력</div>
+    <ul class="pf-list">
+      <li>서울대학교 사범대학 사회교육과 졸업</li>
+      <li>서울대학교 대학원 사회교육과 석사</li>
+      <li>중등학교 정교사 2급 (사회) 자격</li>
+      <li>前 서울 소재 중학교 사회과 교사</li>
+      <li>前 EBS 중학 사회 학습자료 검토위원</li>
+      <li>前 전국연합학력평가 사회탐구 영역 문항 검토 참여</li>
+      <li>現 SEL입시연구소 사회과 담당</li>
+      <li>現 1학년 사회 교과 담당</li>
+      <li>학교 사회·지리 탐구 동아리 지도교사</li>
+    </ul>
+    <div class="pf-sec">주요 지도 분야</div>
+    <ul class="pf-list">
+      <li>정치·경제·사회·문화·지리 통합 수업</li>
+      <li>자료 해석형 문항 및 서술형 평가 지도</li>
+      <li>중학교 사회 내신 및 심화 탐구 수업</li>
+    </ul>
+  </div>
+  <div class="pf-memo">"사회는 외우는 과목이 아니라, 내 주변에서 '아, 이거!' 하고 찾아내는 과목이에요. 교과서 쪽수를 옆에 펴 놓고, 메모지 예시를 떠올리며 한 문제씩 다시 풀어 봐요. 오늘 틀린 문제가 기말고사 점수예요!"<div class="sig">- 이석준 쌤</div></div>
+  <div class="pf-guide">
+    <div class="pg-t">이 분석서 200% 활용법</div>
+    <ol>
+      <li><b>채점 먼저!</b> 모의고사 틀린 문항 번호에 동그라미를 친다.</li>
+      <li><b>교과서 펴기</b> 문항 카드의 '교과서 ○○쪽'을 찾아 해당 부분을 다시 읽는다.</li>
+      <li><b>오답 피하기 확인</b> 내가 고른 선지가 왜 틀렸는지 한 줄로 말해 본다.</li>
+      <li><b>메모지 예시 떠올리기</b> 이석준쌤의 한마디 속 예시를 내 경험으로 바꿔 본다.</li>
+      <li><b>오답 점검표 작성</b> 마지막 쪽 표에 정리하고, 기말고사 전날 이 표만 다시 본다.</li>
+    </ol>
+  </div>
+</div>
+
+<div class="diff">
+  <h2 style="margin-top:0">이석준쌤의 모의고사 코멘트 · 기말 파이널 모의고사 3회</h2>
+  <div class="df-memo">파이널 모의고사 마지막 3회까지 달려오느라 정말 수고 많았어요! 이번 3회는 기말고사 직전 '최종 점검'용이라 교과서 활동 자료와 날개 용어까지 파고드는 고난도 문항을 일부러 많이 넣었어요. 점수가 1, 2회보다 낮게 나와도 전혀 걱정하지 마세요. 여기서 틀린 문제는 실제 시험에서 다시 틀리지 않을 문제가 되니까, 분석서 보면서 구멍만 꼼꼼히 메우면 돼요!<div class="sig">- 이석준 쌤</div></div>
+  <table class="df-tbl">
+    <tr><th>쉬움</th><th>보통</th><th>어려움</th><th>킬러</th></tr>
+    <tr><td>10문항</td><td>11문항</td><td>6문항</td><td>3문항 (13, 24, 29번)</td></tr>
+  </table>
+  <div class="band b1"><div class="bh"><span class="sc">90~100점</span><span class="bt">준비 완료! 이제는 '함정 피하기'만 남았어요</span></div>
+    <div class="bb">고난도 3회에서 이 점수면 실전 준비는 끝났어요! 킬러 13·24·29번 해설을 다시 읽으면서 '본인이, 다른 절차를 거친 후'(헌법 소원), '고용 노동부 vs 노동위원회'처럼 단어 하나로 갈리는 조건만 점검해요. '옳지 않은 것' 발문에 동그라미 치는 습관도 잊지 말고요!</div></div>
+  <div class="band b2"><div class="bh"><span class="sc">75~89점</span><span class="bt">거의 다 왔어요! 짝꿍 개념만 정리하면 90점대</span></div>
+    <div class="bb">기본 개념은 탄탄해요. 틀린 문제는 대부분 비슷한 개념끼리 헷갈린 경우예요. 메모 노트의 짝꿍 개념(민사/형사, 자유권/사회권/청구권, 부당 해고/부당 노동 행위)을 비교하고, 틀린 문항의 교과서 쪽을 펴서 표와 날개 용어를 다시 읽어 봐요.</div></div>
+  <div class="band b3"><div class="bh"><span class="sc">60~74점</span><span class="bt">지금 발견해서 다행! 단원별로 하나씩 메워요</span></div>
+    <div class="bb">구멍을 시험 전에 찾았다는 게 가장 큰 수확이에요. 먼저 Ⅺ-01·02(1~9번)로 법의 의미와 종류를 다지고, 다음은 Ⅺ-03(10~15번) 재판, 그다음 Ⅻ-01(16~20번) 기본권의 종류, 마지막으로 Ⅻ-02·03(21~30번) 기본권 제한·구제와 노동권을 복습해요. 틀린 문항 카드의 교과서 쪽만 소리 내어 읽어도 충분해요.</div></div>
+  <div class="band b4"><div class="bh"><span class="sc">59점 이하</span><span class="bt">진짜 시험은 아직! 쉬운 문제부터 확실하게</span></div>
+    <div class="bb">3회는 일부러 어렵게 만든 회차라 점수에 너무 신경 쓰지 않아도 돼요. 먼저 쉬운 문제(2, 3, 5, 6, 9, 14, 21, 22, 25, 30번)를 완벽하게 만들고, 쌤의 한마디 예시를 내 생활에 대입해 보세요. 모르는 건 시험 전에 꼭 쌤한테 물어봐요. 같이 해요!</div></div>
+</div>
+
+<div class="brand">SEL입시연구소</div>
+<h1>2학기 기말고사 대비 파이널 모의고사 3회 1학년 사회 문항 분석서</h1>
+<div class="sub">SEL입시연구소 학습 자료 · 고난도·실전 최종 점검 회차 · 목일중학교 1학년 대상<br>출제 범위: 사회 ① Ⅺ. 일상생활과 법 ~ Ⅻ. 인권과 기본권 (교과서 201~237쪽)</div>
+<h2>1. 출제 범위와 문항 배치</h2>
+<table>
+  <tr><th style="width:30%">단원</th><th style="width:16%">교과서 쪽</th><th style="width:18%">문항 번호</th><th>핵심 개념</th></tr>
+  <tr><td>Ⅺ-01 법의 의미와 목적</td><td class="c">202~205</td><td class="c">1, 2, 3, 4</td><td>사회 규범, 법과 도덕의 비교(규율 대상·특성·위반 시 결과·목적), 법의 목적(분쟁 예방·해결, 사회 질서 유지, 권리 보호, 공공복리, 정의의 실현), 공익 신고자 보호법</td></tr>
+  <tr><td>Ⅺ-02 법의 종류와 사회법</td><td class="c">206~209</td><td class="c">5, 6, 7, 8, 9</td><td>헌법(최고법, 기본권·국가기관 구성), 민법, 형법, 법의 체계, 사회법의 등장 배경과 목적, 노동법·경제법·사회 보장법</td></tr>
+  <tr><td>Ⅺ-03 재판의 의미와 공정한 재판</td><td class="c">210~217</td><td class="c">10, 11, 12, 13, 14, 15</td><td>재판의 의미, 민사 재판과 형사 재판(원고·피고 / 검사·피고인), 사법권의 독립, 공개·증거 재판주의, 심급 제도(항소·상고), 재심</td></tr>
+  <tr><td>Ⅻ-01 인권 보장과 기본권</td><td class="c">220~227</td><td class="c">16, 17, 18, 19, 20</td><td>인권의 의미와 특성(천부 인권·자연권·보편적 권리), 인권 침해, 헌법과 기본권, 자유권·평등권·참정권·사회권·청구권</td></tr>
+  <tr><td>Ⅻ-02 기본권 제한과 기본권 침해 시 구제</td><td class="c">228~231</td><td class="c">21, 22, 23, 24, 25</td><td>기본권 제한의 요건(국가 안전 보장·질서 유지·공공복리)과 한계(법률로써, 본질적 내용 침해 금지), 법원·헌법재판소·국가 인권 위원회·국민 권익 위원회</td></tr>
+  <tr><td>Ⅻ-03 근로자의 권리와 노동권 보장</td><td class="c">232~237</td><td class="c">26, 27, 28, 29, 30</td><td>근로자의 의미, 근로의 권리, 노동 삼권, 파업·태업, 법으로 보장된 근로 조건, 부당 해고·부당 노동 행위, 고용 노동부·노동위원회, 고용 보험·산재 보험</td></tr>
+</table>
+<table style="margin-top:3mm">
+  <tr><th style="width:20%">난이도</th><th>문항 번호</th><th style="width:12%">문항 수</th></tr>
+  <tr><td class="c">쉬움</td><td>2, 3, 5, 6, 9, 14, 21, 22, 25, 30</td><td class="c">10</td></tr>
+  <tr><td class="c">보통</td><td>1, 4, 10, 11, 12, 15, 16, 17, 20, 26, 27</td><td class="c">11</td></tr>
+  <tr><td class="c">어려움</td><td>7, 8, 18, 19, 23, 28</td><td class="c">6</td></tr>
+  <tr><td class="c">킬러</td><td>13, 24, 29 (교과서 활동 날개 용어(재심)와 구제 기관·노동권 침해 유형의 세부 조건)</td><td class="c">3</td></tr>
+</table>
+
+<div class="pb"></div>
+<h2 style="margin-top:0">2. 꼭 구별해야 할 개념 (오답이 많이 나올 부분)</h2>
+<div class="board">
+<div class="note n0"><div class="nt">법 vs 도덕<span class="nq">1, 2, 15번</span></div><div class="nb">법: 행위의 <u>결과</u> / 강제성 / 국가의 제재 / <u>정의</u>의 실현<br>도덕: 행위의 <u>동기</u> / 자율성 / 양심의 가책·사회적 비난 / <u>선</u>의 실현<br>물건 훔치기·악성 댓글 → 법 위반</div></div>
+<div class="note n1"><div class="nt">헌법 vs 민법 vs 형법<span class="nq">5, 6, 7번</span></div><div class="nb">헌법: <u>최고법</u>, 기본권 + 국가기관의 구성 방법과 권한<br>민법: 개인 간 법률관계(가족·재산, 손해 배상, 유언)<br>형법: <u>범죄와 형벌</u>(절도, 명예 훼손, 사기)</div></div>
+<div class="note n2"><div class="nt">사회법 3형제<span class="nq">7, 8, 9번</span></div><div class="nb">등장: 빈부 격차 <u>확대</u> → 국가가 개인 간 관계에 <u>개입</u><br>노동법: 근로 기준법, 최저 임금법<br>경제법: 독점 규제 및 공정 거래법, <u>소비자 기본법</u><br>사회 보장법: 국민 기초 생활 보장법, 국민 연금법</div></div>
+<div class="note n0"><div class="nt">민사 재판 vs 형사 재판<span class="nq">11, 14, 15번</span></div><div class="nb">민사: <u>원고</u>가 소장 제출 / 원고·피고·소송 대리인 / 변호사 없이도 가능<br>형사: <u>검사</u>가 기소 / 검사·피고인·변호인<br>'피고' vs '<u>피고인</u>' 한 글자 차이 주의!</div></div>
+<div class="note n1"><div class="nt">공정한 재판을 위한 제도<span class="nq">12, 13, 15번</span></div><div class="nb">사법권의 독립: 여론 등 <u>외부 영향</u> 차단<br>공개 재판주의: 일반 시민에게 공개<br>증거 재판주의: <u>증거</u>로만 판결<br>심급 제도: 1→2심 <u>항소</u>, 2→3심 <u>상고</u><br>재심: 확정 판결에 중대한 하자 → 다시 재판</div></div>
+<div class="note n2"><div class="nt">자유권 vs 사회권 vs 청구권<span class="nq">17, 19, 20, 21번</span></div><div class="nb">자유권: 국가 간섭 ×(종교, 사생활, 거주·이전, 집회)<br>사회권: 인간다운 생활 보장 요구(<u>교육</u>, 근로, 환경)<br>청구권: 침해 시 국가에 요구하는 <u>수단</u>(청원권, 재판 청구권)<br>참정권: 선거권, 공무 담임권, 국민 투표권</div></div>
+<div class="note n0"><div class="nt">기본권 제한의 요건 vs 한계<span class="nq">22, 23번</span></div><div class="nb">요건: 국가 안전 보장(군사 시설) / 질서 유지(교통 단속) / 공공복리(피시방 시간)<br>방법: 국회가 만든 <u>법률</u>로써만<br>한계: <u>본질적 내용</u> 침해 금지<br>이유: 국가 권력의 남용 방지</div></div>
+<div class="note n1"><div class="nt">기본권 구제 4기관<span class="nq">24, 25번</span></div><div class="nb">법원: <u>소</u> 제기 → 재판, 조정·화해<br>헌법재판소: <u>헌법 소원</u>(본인이, 다른 절차 다 거친 후)<br>국가 인권 위원회: <u>진정</u> → 조사·시정, 조정<br>국민 권익 위원회: 고충 민원, <u>행정 심판</u></div></div>
+<div class="note n2"><div class="nt">부당 해고 vs 부당 노동 행위<span class="nq">27, 29번</span></div><div class="nb">부당 해고: 결혼·출산 이유 퇴직 강요, 정당한 이유 없는 해고<br>부당 노동 행위: <u>노조</u> 방해, 단체 교섭 거부<br>근로 조건 침해 → <u>고용 노동부</u> / 해고·노조 문제 → <u>노동위원회</u><br>파업 = 작업 중지, 태업 = 능률 저하</div></div>
+</div>
+
+<h2 class="pb">3. 문항별 분석</h2>
+
+<!-- 1 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">1</div><div class="meta"><span class="tag">Ⅺ-01</span><span class="tag">교과서 202~203쪽</span><span class="tag">보통 · 3점</span><span class="tag">옳지 않은 것</span></div><div class="ans">정답 ④</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">법과 도덕의 비교(규율 대상·특성·위반 시 결과·목적)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가)는 <b>도덕</b>, (나)는 <b>법</b>이다. 법은 <b>정의의 실현</b>을, 도덕은 <b>선의 실현</b>을 목적으로 하므로 두 목적을 거꾸로 쓴 ④가 옳지 않다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>⑤ 법은 강제성을 가져 지키지 않으면 국가로부터 제재를 받는다. 교과서 그대로인 옳은 설명이다.</li><li>① 도덕은 개인의 양심에 바탕을 두고 행위의 동기를 중요시한다. 옳은 설명이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">203쪽 '법과 도덕의 특징' 표의 네 줄(규율 대상, 특성, 위반하는 경우, 목적)을 가로로 비교해 외워 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>법은 '정의', 도덕은 '선'! 법정에 있는 정의의 여신상을 떠올려 봐. 법원에 '선의 여신'은 없잖아?</div>
+</div>
+
+<!-- 2 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">2</div><div class="meta"><span class="tag">Ⅺ-01</span><span class="tag">교과서 202쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">그림 자료</span></div><div class="ans">정답 ②</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">법을 어겨 처벌받는 행위와 도덕에 어긋나는 행위의 구별</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">슈퍼에서 물건을 훔친 것(나)과 인터넷 게시판에 악성 댓글을 쓴 것(다)은 <b>법을 어긴 행위</b>로 처벌받을 수 있다. (가), (라)는 <b>도덕</b>에 어긋나는 행위이다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>(가) 버스에서 자리를 양보하지 않는 것은 비난받을 수는 있어도 국가가 처벌하지는 않는다.</li><li>(다) 악성 댓글은 '말'일 뿐이라고 넘기기 쉽지만 다른 사람의 명예를 훼손하는 등 법적 처벌을 받을 수 있다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>자리 안 비켜 주면 눈총(사회적 비난), 물건 훔치면 경찰(국가의 제재)! 댓글도 손가락으로 저지르는 행동이라 처벌받을 수 있어.</div>
+</div>
+
+<!-- 3 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">3</div><div class="meta"><span class="tag">Ⅺ-01</span><span class="tag">교과서 204쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">사례 적용</span></div><div class="ans">정답 ①</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">법의 목적: 행동 기준 제시를 통한 분쟁 예방·해결과 사회 질서 유지</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">법은 사람들이 <b>지켜야 하는 행동과 하면 안 되는 행동의 기준</b>을 알려 주어 분쟁을 예방·해결하고 사회 질서를 유지한다. 학교 폭력 사례는 법이 그 기준이 되어 처분을 내린 경우이다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>② 개인의 양심에 호소하여 선을 실현하는 것은 도덕의 역할이다.</li><li>③ 법은 소수 집단의 이익이 아니라 사회 전체의 이익(공공복리)을 추구한다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>학교 규칙에 '폭력 금지'라고 써 있으면 다들 하면 안 되는 걸 알지? 법은 사회 전체의 '이건 하면 안 돼!' 목록이야.</div>
+</div>
+
+<!-- 4 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">4</div><div class="meta"><span class="tag">Ⅺ-01</span><span class="tag">교과서 204쪽</span><span class="tag">보통 · 4점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ③</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">「공익 신고자 보호법」과 법의 목적(공공복리 추구, 정의의 실현)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">이 법은 사회 전체의 이익인 <b>공공복리</b>를 추구하며(ㄱ), 투명하고 <b>정의로운 사회를 실현하는 장치</b>가 될 수 있다(ㄴ).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄹ: 법이 궁극적으로 추구하는 것은 정의의 실현이다. 사회 질서 유지는 그 과정에서의 역할이다.</li><li>ㄷ: 공익 신고자 보호는 법(제15조)으로 강제되므로 개인의 양심에만 맡기는 도덕의 영역이 아니다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">'두루두루 읽어 보자'의 공익 신고자 보호법 자료를 법의 목적(분쟁 예방·해결, 질서 유지, 권리 보호, 공공복리, 정의 실현)과 연결해 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>회사 비리를 신고했다고 잘리면 아무도 신고 안 하겠지? 그래서 법이 신고한 사람을 지켜 주는 거야. 최종 목표는 언제나 '정의'!</div>
+</div>
+
+<!-- 5 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">5</div><div class="meta"><span class="tag">Ⅺ-02</span><span class="tag">교과서 206쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">표 선지</span></div><div class="ans">정답 ⑤</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">일상 속 헌법·민법·형법의 적용(손해 배상·절도·행복 추구권)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">치료비 배상 요구는 <b>민법</b>(제750조 손해 배상), 절도죄 체포는 <b>형법</b>(제329조), 노래를 들으며 행복을 누리는 것은 <b>헌법</b>(제10조 행복 추구권)과 관련된다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">② (가)를 헌법으로 고르기 쉽지만, 개인 간의 손해 배상은 민법의 영역이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>다쳐서 '물어 줘!' = 민법, 훔쳐서 '체포!' = 형법, 콘서트에서 '행복해~' = 헌법. 돈 문제는 민법, 수갑은 형법이야.</div>
+</div>
+
+<!-- 6 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">6</div><div class="meta"><span class="tag">Ⅺ-02</span><span class="tag">교과서 207쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">개념 확인</span></div><div class="ans">정답 ②</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">헌법의 의미: 최고법, 기본권 규정, 국가기관의 구성 방법과 권한</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">'이 법'은 <b>최고법인 헌법</b>이다. 헌법은 모든 국민이 누려야 할 <b>기본권</b>과 <b>국가기관의 구성 방법과 권한</b>을 담고 있다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">① 형법, ③ 민법, ④ 경제법, ⑤ 사회 보장법에 대한 설명이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>헌법은 나라의 설계도야. 국민의 권리는 뭐고, 국회·정부·법원은 어떻게 만드는지 다 여기 적혀 있어.</div>
+</div>
+
+<!-- 7 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">7</div><div class="meta"><span class="tag">Ⅺ-02</span><span class="tag">교과서 207~208쪽</span><span class="tag">어려움 · 4점</span><span class="tag">조문 자료</span></div><div class="ans">정답 ①</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">민법·형법·사회법(노동법)의 구별과 법의 체계</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가)는 유언에 관한 <b>민법</b>, (나)는 명예 훼손을 처벌하는 <b>형법</b>, (다)는 근로 조건을 규정한 <b>사회법(노동법)</b>이다. 민법은 개인 간의 법률관계를(ㄱ), 형법은 절대로 하지 말아야 할 행위를 범죄로 규정하며(ㄴ), 모든 법은 <b>최고법인 헌법</b>에 어긋나지 않아야 한다(ㄹ).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄷ: 사회법은 근로 조건을 자유로운 계약에만 맡기지 않고 국가가 개인 간의 관계에 개입하려고 등장하였다. 정반대 설명이다.</li><li>(가) 유언 조문은 '가족·재산'에 관한 민법이다. 낯선 조문이라 헌법으로 착각하기 쉽다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">207쪽 '일상생활의 다양한 법' 그림 속 조문(헌법 제15조, 민법 제1066조, 형법 제307조)을 확인해 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>유언장은 내 재산을 가족에게 남기는 거니까 민법, 거짓 소문 퍼뜨려 명예 훼손은 형법! 최저 임금처럼 국가가 끼어들어 약자를 지키면 사회법.</div>
+</div>
+
+<!-- 8 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">8</div><div class="meta"><span class="tag">Ⅺ-02</span><span class="tag">교과서 208쪽</span><span class="tag">어려움 · 4점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ④</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">사회법의 등장 배경(빈부 격차 확대, 근로 조건 악화)과 목적</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">근로 조건 악화 등 사회문제를 해결하려고 <b>국가가 개인 간의 관계에 개입</b>하는 사회법이 등장하였다(ㄱ). 사회법의 목적은 <b>사회적 약자를 비롯한 모든 국민의 인간다운 삶 보장</b>이다(ㄷ).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄴ: 자본주의가 발달하면서 빈부 격차가 '줄어든' 것이 아니라 '더욱 커졌다'. 단어 하나를 바꾼 함정이다.</li><li>ㄹ: 범죄와 형벌을 규정하는 것은 형법이다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>성냥팔이 소녀 시대엔 '계약했으니 네 책임'이라며 나라가 모른 척했어. 격차가 너무 커지니까 국가가 '이제 내가 끼어들게!' 한 게 사회법이야.</div>
+</div>
+
+<!-- 9 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">9</div><div class="meta"><span class="tag">Ⅺ-02</span><span class="tag">교과서 208~209쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">사례 적용</span></div><div class="ans">정답 ⑤</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">사회법의 종류: 노동법·경제법·사회 보장법</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">「독점 규제 및 공정 거래에 관한 법률」은 기업 간 공정한 경쟁을 유도하는 <b>경제법</b>이며, <b>「소비자 기본법」</b>도 경제법에 속한다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>①② 「근로 기준법」, 「최저 임금법」은 노동법이다.</li><li>③④ 「국민 연금법」, 「국민 기초 생활 보장법」은 사회 보장법이다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>닭고기 회사들이 짜고 값 올리기 = 공정 거래 위반 = 경제법. 시장에서 기업이랑 소비자 사이 '공정'을 지키는 법이 경제법이야.</div>
+</div>
+
+<!-- 10 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">10</div><div class="meta"><span class="tag">Ⅺ-03</span><span class="tag">교과서 211쪽</span><span class="tag">보통 · 3점</span><span class="tag">옳지 않은 것</span></div><div class="ans">정답 ③</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">재판의 의미와 기능, 재판 외의 분쟁 해결 방법</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">층간 소음 같은 분쟁은 <b>관리 사무소 중재, 이웃 사이 센터, 환경 분쟁 조정 위원회</b> 등 재판 외의 방법으로도 해결할 수 있다. '반드시 재판을 통해서만'이라는 ③이 옳지 않다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">⑤ 재판에는 많은 시간과 비용이 들어 재판 없이 해결하는 것이 더 좋은 선택이 될 수 있다는 것은 교과서 그대로의 옳은 내용이다.</div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">211쪽 '층간 소음을 해결하는 5가지 방법'에서 재판은 마지막 다섯 번째 방법이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>윗집이 쿵쿵거릴 때 바로 소송부터 걸진 않잖아? 관리 사무소에 먼저 말하는 것처럼 재판은 맨 마지막 카드야.</div>
+</div>
+
+<!-- 11 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">11</div><div class="meta"><span class="tag">Ⅺ-03</span><span class="tag">교과서 211~213쪽</span><span class="tag">보통 · 4점</span><span class="tag">사례 비교</span></div><div class="ans">정답 ①</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">민사 재판과 형사 재판의 구별(소송 제기 주체, 당사자 명칭)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가)는 손해 배상을 청구한 <b>민사 재판</b>, (나)는 사기죄를 처벌한 <b>형사 재판</b>이다. 민사 재판의 원고와 피고는 <b>변호사 없이 직접 소송을 진행할 수도 있다</b>.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>② 민사 재판은 원고가 소장을 제출하면서 시작된다. 검사가 소송을 제기하는 것은 형사 재판이다.</li><li>③ 형사 재판에서 범죄 혐의로 재판을 받는 사람은 '피고'가 아니라 '피고인'이다.</li><li>⑤ 죄의 유무와 형벌의 종류·양을 판결하는 것은 형사 재판의 판사이다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>결혼식 영상 날린 예식장에 '돈 물어내!' = 민사, 보이스 피싱범 감옥행 = 형사. '인' 한 글자가 붙으면 형사 재판의 피고인!</div>
+</div>
+
+<!-- 12 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">12</div><div class="meta"><span class="tag">Ⅺ-03</span><span class="tag">교과서 214쪽</span><span class="tag">보통 · 3점</span><span class="tag">그림 자료</span></div><div class="ans">정답 ③</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">심급 제도(3심제), 항소와 상고, 확정 판결</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">1심 판결에 불복하여 2심을 청구하는 것은 <b>항소</b>, 2심 판결에 불복하여 3심을 청구하는 것은 <b>상고</b>이다. ③은 상고를 항소라고 잘못 썼다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>⑤ 항소나 상고를 하지 않으면 해당 판결이 확정 판결이 된다. 옳은 설명이다.</li><li>② 1심은 지방 법원에서 담당한다. 옳은 설명이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">그림 ③-2에서 화살표 위의 글자(1심→2심 '항소', 2심→3심 '상고')를 확인한다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>항소는 '항'상 먼저(1→2), 상고는 '상'층 대법원으로(2→3)! 대법원은 꼭대기 층이라고 기억해.</div>
+</div>
+
+<!-- 13 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">13</div><div class="meta"><span class="tag">Ⅺ-03</span><span class="tag">교과서 214~215쪽</span><span class="tag">킬러 · 4점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ⑤</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">불공정 재판 사례와 공정한 재판을 위한 제도(증거 재판주의, 재심, 사법권의 독립)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">고문을 통한 자백 외에 증거가 없었던 것은 <b>증거 재판주의</b>에 어긋나고(ㄱ), <b>재심</b>은 이미 확정된 판결에 중대한 하자가 있을 때 다시 하는 재판이다(ㄴ). 공정한 재판이 보장되지 않으면 <b>인권을 보호하기 어렵다</b>(ㄹ).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄷ: 법관이 여론 등 외부의 영향을 받지 않도록 하는 것은 사법권의 독립이다. 공개 재판주의는 재판 과정을 일반 시민에게 공개하는 것이다.</li><li>ㄴ: '재심'은 215쪽 활동 날개의 용어 풀이에만 나오는 세부 개념이라 모르면 빼 버리기 쉽다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">215쪽 활동 '공정한 재판이란 무엇인지 토의하기'의 사례와 날개 용어(공판 조서, 재심)를 함께 읽어 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>증거 없이 '네가 범인!' 하면 증거 재판주의 위반, 판사가 여론 눈치 보면 사법권 독립 위반이야. 잘못된 판결 다시 하는 '재심'은 다시 재(再), 살필 심(審)!</div>
+</div>
+
+<!-- 14 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">14</div><div class="meta"><span class="tag">Ⅺ-03</span><span class="tag">교과서 213, 217쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ②</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">형사 재판의 참여자(판사, 검사, 피고인, 변호인)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">강도는 범죄 행위이므로 <b>형사 재판</b>이 열리고, <b>판사, 검사, 피고인</b>(변호인)이 참여한다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">ㄴ, ㅁ: 원고와 소송 대리인은 민사 재판의 참여자이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>형사 재판 4인방은 판사·검사·피고인·변호인! '검사'가 보이면 형사, '원고'가 보이면 민사야.</div>
+</div>
+
+<!-- 15 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">15</div><div class="meta"><span class="tag">Ⅺ-03</span><span class="tag">교과서 203, 207, 211, 214쪽</span><span class="tag">보통 · 3점</span><span class="tag">표 선지</span></div><div class="ans">정답 ④</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">Ⅺ단원 종합: 법과 도덕, 법의 체계, 재판의 종류, 공개 재판주의</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가) 법은 <b>겉으로 드러나는 행위와 결과</b>를 중요시한다(×). (나) 모든 법은 최고법인 헌법에 어긋나지 않아야 한다(○). (다) 민사 재판은 <b>원고</b>가 소송을 제기한다(×). (라) <b>공개 재판주의</b>(○).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>② (다)를 ○로 판단하기 쉽다. 검사가 소송을 제기하는 것은 형사 재판뿐이다.</li><li>① (가)를 ○로 판단하기 쉽다. 동기를 중요시하는 것은 도덕이다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>OX 퀴즈는 한 칸만 틀려도 끝! 법=행동 결과, 민사=원고, 형사=검사. 이 세 개만 헷갈리지 않으면 돼.</div>
+</div>
+
+<!-- 16 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">16</div><div class="meta"><span class="tag">Ⅻ-01</span><span class="tag">교과서 221쪽</span><span class="tag">보통 · 3점</span><span class="tag">개념 확인</span></div><div class="ans">정답 ③</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">인권의 의미와 특성(천부 인권, 자연권, 보편적 권리)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가)는 <b>인권</b>이다. 인권은 <b>근대 시민 혁명 이후</b> 인권 의식이 성장하면서 우리 사회의 보편적인 가치가 되었다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>① 인권은 국가에서 보장하기 전부터 자연적으로 부여된 권리(자연권)이다.</li><li>⑤ 인권 침해는 사회 구성원의 편견이나 고정 관념 때문에 발생하는 경우가 많다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">221쪽 '인권의 특성' 표(천부 인권·자연권·보편적 권리)를 용어와 뜻으로 짝지어 외운다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>인권은 태어날 때 '기본 장착'이야. 나라가 선물로 주는 게 아니라 원래부터 있는 거라 '자연권'이라고 해.</div>
+</div>
+
+<!-- 17 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">17</div><div class="meta"><span class="tag">Ⅻ-01</span><span class="tag">교과서 221, 223쪽</span><span class="tag">보통 · 3점</span><span class="tag">표 선지</span></div><div class="ans">정답 ⑤</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">인권 침해 사례와 침해된 기본권의 유형(자유권, 평등권)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가)는 <b>종교의 자유</b>, (나)는 <b>사생활의 비밀과 자유</b>가 침해된 것으로 모두 <b>자유권</b> 침해이고, (다)는 사회적 신분에 의한 차별로 <b>평등권</b> 침해이다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>③ (가) 종교 수업 강요를 '교육' 때문에 사회권으로 고르기 쉽지만, 침해된 것은 종교의 자유이다.</li><li>② (나)를 평등권으로 고르기 쉽지만, 몰래 감시하는 것은 차별이 아니라 사생활의 자유 침해이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">221쪽 활동 '인권의 침해 사례 분석하기'의 세 학생 조언(이서·도원·은율)과 연결해 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>종교 강요, CCTV로 몰래 감시 = '내 마음대로 할 자유' 침해라 자유권. '학생이 아니라서' 요금 더 내기 = 차별이라 평등권!</div>
+</div>
+
+<!-- 18 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">18</div><div class="meta"><span class="tag">Ⅻ-01</span><span class="tag">교과서 222~223쪽</span><span class="tag">어려움 · 3점</span><span class="tag">조문 자료</span></div><div class="ans">정답 ②</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">헌법과 기본권, 기본권을 구체화하는 법률과 제도, 헌법 제37조 ①</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">헌법의 기본권 규정은 <b>추상적</b>이므로 이를 구체적으로 실현할 <b>법률</b>이 필요하고, 정부는 이를 바탕으로 제도(청소년 방과 후 아카데미 등)를 만들어 시행한다. '구체적이므로 별도의 법률이 필요하지 않다'는 ②가 옳지 않다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>⑤ 헌법 제37조 ①에 따라 헌법에 명시되지 않은 권리도 보장된다. '헌법에 없으면 보장 안 된다'고 착각하면 ⑤를 고르게 된다.</li><li>④ 헌법에 인권을 규정하는 까닭은 국가의 부당한 간섭이나 침해로부터 개인의 인권을 지키기 위해서이다. 옳은 설명이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">222쪽 '청소년의 권리를 보장하는 법률과 제도'의 흐름(헌법 → 법률 → 제도)을 그려 본다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>헌법은 '청소년 복지 챙겨!'라고 크게만 말해. 그걸 「청소년 기본법」이 구체적으로 정하고, 정부가 방과 후 아카데미를 운영하는 거지.</div>
+</div>
+
+<!-- 19 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">19</div><div class="meta"><span class="tag">Ⅻ-01</span><span class="tag">교과서 223쪽</span><span class="tag">어려움 · 4점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ④</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">자유권과 사회권의 의미와 종류(청구권·참정권과의 구별)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">(가)는 <b>자유권</b>(거주·이전의 자유, 직업 선택의 자유 등), (나)는 <b>사회권</b>(교육받을 권리, 쾌적한 환경에서 살 권리 등)이다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄷ: 기본권 침해 시 국가에 일정한 행위를 요구하는 수단적 성격의 권리는 청구권이다.</li><li>ㄹ: 대표를 뽑는 선거권은 참정권이다. '국가에 요구'라는 말만 보고 사회권에 넣으면 안 된다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>자유권은 '나라야, 간섭하지 마!', 사회권은 '나라야, 인간답게 살게 도와줘!', 청구권은 '침해됐으니 해결해 줘!'야. 투표는 참정권!</div>
+</div>
+
+<!-- 20 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">20</div><div class="meta"><span class="tag">Ⅻ-01</span><span class="tag">교과서 223~224쪽</span><span class="tag">보통 · 3점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ①</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">기본권 사례 분류(참정권, 자유권, 청구권, 사회권)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">18세 이상 선거 참여는 <b>참정권</b>(ㄱ), 국민 신문고에 문서로 민원을 신청하는 것은 <b>청원권(청구권)</b>이다(ㄷ).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄴ: 요구 사항을 알리려고 모이는 것은 집회의 자유로 자유권이다.</li><li>ㄹ: 중학교까지 교육받을 수 있는 것은 교육받을 권리로 사회권이다. '교육 받을 자유'로 착각하지 말자.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">224쪽 활동 '헌법이 보장하는 기본권 사례 찾아보기' ①~⑤의 답(참정권·자유권·평등권·사회권·청구권)을 확인한다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>국민 신문고에 '문화 시설 지어 주세요!' 쓰는 건 청원권, 그래서 청구권이야. 무상 의무 교육은 나라가 챙겨 주는 사회권!</div>
+</div>
+
+<!-- 21 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">21</div><div class="meta"><span class="tag">Ⅻ-02</span><span class="tag">교과서 223, 228쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">사례 적용</span></div><div class="ans">정답 ⑤</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">감염병 자가 격리로 제한된 기본권(자유권)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">자가 격리로 집 밖으로 나갈 수 없게 된 것은 <b>자유권</b>의 제한이다. <b>거주·이전의 자유</b>는 자유권에 해당한다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">① 교육받을 권리, ④ 근로의 권리는 사회권이고, ② 선거권은 참정권, ③ 청원권은 청구권이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>코로나 때 집콕하라고 하니까 답답했지? 그게 '마음대로 돌아다닐 자유'가 제한된 거야. 자유권!</div>
+</div>
+
+<!-- 22 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">22</div><div class="meta"><span class="tag">Ⅻ-02</span><span class="tag">교과서 229쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">표 선지</span></div><div class="ans">정답 ①</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">기본권 제한의 요건(국가 안전 보장, 질서 유지, 공공복리)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">과속·신호 위반 단속은 교통질서를 위한 <b>질서 유지</b>, 군사 시설 촬영 제한은 <b>국가 안전 보장</b>을 위한 것이다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">② 두 목적을 바꾸어 짝지은 선지이다. '군사'라는 단서는 국가 안전 보장을 가리킨다.</div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">229쪽 '기본권의 제한' 그림의 세 장면(피시방 이용 시간–공공복리, 교통 단속–질서 유지, 군사 시설 촬영–국가 안전 보장)을 짝지어 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>무단 횡단 단속 = 질서 유지, 군대 사진 금지 = 나라 안전, 청소년 피시방 10시 제한 = 모두의 이익(공공복리)!</div>
+</div>
+
+<!-- 23 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">23</div><div class="meta"><span class="tag">Ⅻ-02</span><span class="tag">교과서 229쪽</span><span class="tag">어려움 · 4점</span><span class="tag">조문 자료</span></div><div class="ans">정답 ④</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">헌법 제37조 ②: 기본권 제한의 요건·방법·한계와 그 이유</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">㉠은 기본권 제한의 <b>요건</b>(ㄱ), ㉢은 <b>본질적 내용 침해 금지</b>라는 한계이다(ㄷ). 한계를 엄격히 정한 것은 <b>국가 권력의 남용을 방지</b>하여 기본권을 최대한 보장하기 위해서이다(ㄹ).</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">ㄴ: 기본권은 국회에서 만든 법률로써만 제한할 수 있다. 행정 기관의 결정만으로는 제한할 수 없다.</div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">237쪽 서술형 3번(밑줄 친 '법률로써 제한', '본질적인 내용 침해 금지'를 명시한 까닭)을 직접 써 본다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>기본권 제한은 '왜(요건) → 어떻게(법률로) → 어디까지(본질은 건드리지 마)' 3단계야. 이유는 나라가 힘을 함부로 쓰지 못하게!</div>
+</div>
+
+<!-- 24 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">24</div><div class="meta"><span class="tag">Ⅻ-02</span><span class="tag">교과서 230쪽</span><span class="tag">킬러 · 4점</span><span class="tag">옳지 않은 것</span></div><div class="ans">정답 ③</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">기본권 침해 시 구제 기관과 방법(법원, 헌법재판소, 국가 인권 위원회, 국민 권익 위원회)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v"><b>헌법 소원</b>은 기본권을 침해받은 <b>본인</b>이 청구할 수 있으며, <b>다른 구제 절차를 모두 거친 후</b>에 청구할 수 있다. ③은 두 조건을 모두 반대로 썼다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>⑤ 행정 기관(구청)의 잘못된 처분을 취소해 달라는 것은 국민 권익 위원회에 제기하는 행정 심판이다. 법원 소송으로 착각하기 쉽다.</li><li>④ 국가 인권 위원회는 진정을 조사하여 바로잡아 준다. 옳은 설명이다.</li><li>② (나)는 법률(「의료법」)이라는 공권력에 의한 침해이므로 헌법재판소의 헌법 소원 사례이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">230쪽 네 기관의 그림 사례(개 물림–법원, 의료법–헌법재판소, 교실 CCTV–국가 인권 위원회, 영업 정지–국민 권익 위원회)와 본문의 세부 조건을 짝지어 둔다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>헌법 소원은 '마지막 비상구'야. 다른 방법 다 써 보고 안 될 때, 그것도 피해 본 내가 직접! 친구 대신 신청하는 건 안 돼.</div>
+</div>
+
+<!-- 25 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">25</div><div class="meta"><span class="tag">Ⅻ-02</span><span class="tag">교과서 230, 237쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">개념 확인</span></div><div class="ans">정답 ②</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">기본권 구제 기관으로서의 법원(재판, 조정·화해)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v"><b>법원</b>은 재판을 하여 침해된 기본권을 구제하며, 기본권 침해로 분쟁이 발생하면 법원에 <b>조정이나 화해</b>를 신청할 수도 있다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">③ 국가 인권 위원회도 조정 절차를 운영하지만, '재판'을 하는 기관은 법원뿐이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>'재판'이라는 단어가 나오면 무조건 법원! 판사가 있는 곳이 법원이야.</div>
+</div>
+
+<!-- 26 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">26</div><div class="meta"><span class="tag">Ⅻ-03</span><span class="tag">교과서 233쪽</span><span class="tag">보통 · 3점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ①</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">근로자의 의미(직업의 종류·근로 기간과 무관)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">근로자는 <b>임금을 받으려고 사용자에게 근로를 제공하는 사람</b>(ㄷ)으로, 직업의 종류와 근로 기간에 상관없이 <b>공무원</b>(ㄱ)이나 일정 기간만 일하는 사람도 포함된다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄴ: 한 달만 일하는 아르바이트생도 근로자이다(235쪽 스스로 확인하기 2번 말풍선).</li><li>ㄹ: 직업의 종류와 상관없이 임금을 받고 일하면 근로자이다.</li></ul></div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>편의점 알바 한 달도, 시청 공무원도 월급 받고 일하면 다 근로자야. '얼마나 오래'나 '무슨 일'이 아니라 '임금 받고 일하냐'가 기준!</div>
+</div>
+
+<!-- 27 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">27</div><div class="meta"><span class="tag">Ⅻ-03</span><span class="tag">교과서 233쪽</span><span class="tag">보통 · 4점</span><span class="tag">옳지 않은 것</span></div><div class="ans">정답 ④</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">노동 삼권(단결권, 단체 교섭권, 단체 행동권)과 쟁의 행위(파업, 태업)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">집단으로 한꺼번에 작업을 중지하는 것은 <b>파업</b>이다. <b>태업</b>은 의도적으로 일의 능률을 떨어뜨리는 행위이므로 ④가 옳지 않다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">③ (다)는 단체 교섭이 원만하지 않을 때 하는 쟁의 행위로, 단체 행동권의 행사이다. 옳은 설명이다.</div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">233쪽 '근로자의 쟁의 행위 유형' 표(파업, 태업)를 확인한다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>파업은 '아예 멈춤', 태업은 '천천히 대충'. 일을 '태'만하게 하면 태업이라고 기억해!</div>
+</div>
+
+<!-- 28 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">28</div><div class="meta"><span class="tag">Ⅻ-03</span><span class="tag">교과서 234쪽</span><span class="tag">어려움 · 3점</span><span class="tag">&lt;보기&gt; 고르기</span></div><div class="ans">정답 ⑤</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">법으로 보장된 근로 조건(임금, 근로 시간, 휴식 시간)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v"><b>최저 임금보다 적은 시급</b>(ㄴ)과 6시간 일하는 동안 <b>휴식 시간을 주지 않은 것</b>(ㄷ)은 노동권 침해이다. 4시간 일하면 30분 이상의 휴식 시간을 주어야 한다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>ㄷ: '8시간 일해야 1시간 휴식'만 기억하면 6시간 근무는 괜찮다고 착각한다. 4시간만 일해도 30분 이상 쉬어야 한다.</li><li>ㄱ, ㄹ: 정해진 날짜에 본인에게 현금 지급, 1주 40시간 이내 근무는 법에 맞는 근로 조건이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">234쪽 '법으로 보장된 근로 조건' 표의 숫자(1일 8시간·1주 40시간, 4시간–30분·8시간–1시간, 해고 30일 전 문서 통보)를 정리한다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>알바 6시간 하는데 쉬는 시간 0분? 위법이야! 4시간에 30분, 8시간에 1시간. '4·30, 8·1' 외워 두자.</div>
+</div>
+
+<!-- 29 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">29</div><div class="meta"><span class="tag">Ⅻ-03</span><span class="tag">교과서 234쪽</span><span class="tag">킬러 · 4점</span><span class="tag">표 선지</span></div><div class="ans">정답 ③</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">노동권 침해 유형(부당 해고, 부당 노동 행위, 근로 조건 침해)과 구제 기관</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">결혼을 이유로 한 퇴직 강요는 <b>부당 해고</b>, 정당한 이유 없는 단체 교섭 거부는 <b>부당 노동 행위</b>이다. 협의 없는 초과 근무는 근로 조건 침해이므로 <b>고용 노동부</b>에 구제를 신청할 수 있다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v"><ul><li>① (가) 퇴직 강요를 '노동' 관련이라 부당 노동 행위로 고르기 쉽다. 결혼·출산을 이유로 내보내는 것은 부당 해고이다.</li><li>④ 노동위원회는 부당 해고나 부당 노동 행위의 구제 기관이다. 근로 조건 침해는 고용 노동부이다.</li></ul></div></div>
+  <div class="row"><div class="k">복습 포인트</div><div class="v">234쪽 본문 '근로 조건의 침해는 고용 노동부, 부당 해고나 부당 노동 행위는 노동위원회'를 그대로 외운다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>'노동조합' 괴롭히면 부당 노동 행위, '나'를 내보내면 부당 해고! 야근 강요 같은 근로 조건 문제는 고용 노동부, 해고·노조 문제는 노동위원회.</div>
+</div>
+
+<!-- 30 -->
+<div class="qwrap">
+<div class="q"><div class="qh"><div class="no">30</div><div class="meta"><span class="tag">Ⅻ-03</span><span class="tag">교과서 234쪽</span><span class="tag">쉬움 · 3점</span><span class="tag">옳지 않은 것</span></div><div class="ans">정답 ②</div></div><div class="qb">
+  <div class="row"><div class="k">핵심 개념</div><div class="v">노동권 보장을 위한 국가와 시민의 노력(고용 보험, 산업 재해 보상 보험, 「중대 재해 기업 처벌법」)</div></div>
+  <div class="row"><div class="k">정답 근거</div><div class="v">근로자는 <b>노동조합, 시민단체 등과 함께</b> 노동권 침해에 대응할 수 있으며, 고용 노동부, 노동위원회, 법원 등을 통해 구제받을 수 있다. ②는 '대응할 수 없고', '혼자 법원에만'이라고 잘못 썼다.</div></div>
+  <div class="row"><div class="k">오답 피하기</div><div class="v">① 고용 보험과 ③ 산업 재해 보상 보험의 뜻이 서로 바뀌지 않았는지 확인한다. 둘 다 교과서 날개 용어 그대로의 옳은 설명이다.</div></div>
+</div></div>
+<div class="memo"><span class="who">이석준쌤의 한마디</span>「중대 재해 기업 처벌법」은 시민 10만 명이 청원해서 만든 법이야. 혼자보다 같이 할 때 힘이 세다는 증거!</div>
+</div>
+
+<div class="keep">
+<h2>4. 나의 오답 점검표</h2>
+<table class="chk">
+  <tr><th style="width:12%">틀린 문항</th><th style="width:20%">교과서 쪽</th><th style="width:28%">헷갈린 개념</th><th>다시 정리한 내용</th></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+  <tr><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
+
+</body>
+</html>

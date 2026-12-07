@@ -15,7 +15,7 @@ old = open(EXAM + '1학년_사회_문항분석서.html', encoding='utf-8').read(
 head = old[:old.index('<div class="diff">')]
 tail = old[old.index('<div class="keep">'):]
 for x, y in [('2학기 중간고사 대비 모의고사', '2학기 기말고사 대비 모의고사'), ('사회 ① Ⅶ~Ⅸ단원 · 교과서 128~179쪽', '사회 ① Ⅺ~Ⅻ단원 · 교과서 201~237쪽'),
-             ('<small>D-3 모의고사</small>', f'<small>기말 모의고사 {N}회</small>'), ('오늘 틀린 문제가<br>3일 뒤 중간고사 점수!', '오늘 틀린 문제가<br>기말고사 점수!'),
+             ('<small>D-3 모의고사</small>', f'<small>기말 {N}회</small>'), ('오늘 틀린 문제가<br>3일 뒤 중간고사 점수!', '오늘 틀린 문제가<br>기말고사 점수!'),
              ('오늘 틀린 문제가 3일 뒤 중간고사 점수예요!', '오늘 틀린 문제가 기말고사 점수예요!'), ('중간고사 전날', '기말고사 전날')]:
     assert x in head, x
     head = head.replace(x, y)
