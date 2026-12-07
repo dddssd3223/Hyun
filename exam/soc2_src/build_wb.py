@@ -54,7 +54,7 @@ for ui, u in enumerate(U):
 
 parts = (f'<div class="part"><h2 style="margin-top:0">PART 1. 교과서 빈칸 채우기 50</h2>\n<div class="intro">교과서 핵심 문장의 빈칸에 알맞은 말을 써 보자. 오른쪽의 쪽수는 교과서 위치이다.</div>\n{p1}\n</div>\n'
          f'<div class="part"><h2 style="margin-top:0">PART 2. 헷갈리는 개념 OX 50</h2>\n<div class="intro">옳으면 O, 옳지 않으면 X에 표시하자. X라면 어디가 틀렸는지 밑줄을 긋고 고쳐 써 보자.</div>\n{p2}\n</div>\n'
-         f'<div class="part"><h2 style="margin-top:0">PART 3. 교과서 자료·그림 문제</h2>\n<div class="intro">교과서에 실린 그림, 사진, 만화, 도표를 보고 물음에 답해 보자. 자료 위 쪽수로 교과서 위치를 확인할 수 있다.</div>\n' + '\n'.join(p3) + '\n</div>\n')
+         + (f'<div class="part"><h2 style="margin-top:0">PART 3. 교과서 자료·그림 문제</h2>\n<div class="intro">교과서에 실린 그림, 사진, 만화, 도표를 보고 물음에 답해 보자. 자료 위 쪽수로 교과서 위치를 확인할 수 있다.</div>\n' + '\n'.join(p3) + '\n</div>\n' if F else ''))
 
 s = open(EXAM + '1학년_사회_교과서문제집.html', encoding='utf-8').read()
 a = s.index('<div class="part">'); b = s.rindex('</body>')
@@ -63,6 +63,8 @@ rep = [('목일중학교 1학년 · 2026학년도 2학기 중간고사 대비', 
        ('사회 ① Ⅶ~Ⅸ단원 · 교과서 128~179쪽', '사회 ① Ⅺ~Ⅻ단원 · 교과서 201~237쪽'),
        ('<small>교과서 169선</small>', f'<small>교과서 {TOT}선</small>'),
        ('교과서 그림·사진·자료 문제 69', f'교과서 그림·사진·자료 문제 {len(F)}')]
+if not F:
+    rep[-1] = ('<li>교과서 그림·사진·자료 문제 69</li>', '')
 for x, y in rep:
     assert x in s, x
     s = s.replace(x, y)
