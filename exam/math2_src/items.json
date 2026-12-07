@@ -1,0 +1,469 @@
+[
+ {
+  "src": "S4",
+  "stem": "&lt;보기&gt; 중에서 다각형에 대한 설명으로 옳은 것은?",
+  "pts": 4,
+  "pic": null,
+  "pic_w": "70%",
+  "bogi": [
+   "ㄱ. 육각형의 내각의 크기의 합은 720°이다.",
+   "ㄴ. 한 내각의 크기와 한 외각의 크기가 서로 같은 정다각형은 정사각형뿐이다.",
+   "ㄷ. 삼각형의 외각의 크기의 합은 180°이다.",
+   "ㄹ. 한 꼭짓점에서 그을 수 있는 대각선의 개수가 9인 다각형의 대각선의 개수는 54이다.",
+   "ㅁ. 한 내각의 크기가 140°인 정다각형의 대각선의 개수는 30이다."
+  ],
+  "bx": null,
+  "opts": [
+   "ㄱ, ㄴ, ㄷ",
+   "ㄱ, ㄴ, ㄹ",
+   "ㄴ, ㄷ, ㄹ",
+   "ㄴ, ㄷ, ㅁ",
+   "ㄷ, ㄹ, ㅁ"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D6",
+  "stem": "그림과 같이 강에 의해 (A), (B), (C), (D), (E), (F)의 여섯 구역으로 나누어진 지역이 있다. 서로 다른 두 구역을 직접 연결하는 도로를 각각 하나씩 건설하려고 한다. 이때 건설해야 하는 도로는 모두 몇 개인가?",
+  "pts": 4,
+  "pic": "dogok_q6.png",
+  "pic_w": "55%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "9개",
+   "12개",
+   "15개",
+   "16개",
+   "18개"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S5",
+  "stem": "그림에서 ∠BAD = 133°, ∠DCF = 77°이고 ∠ABE = ∠EBC, ∠ADF = ∠FDC일 때, ∠BEF의 크기는?",
+  "pts": 4,
+  "pic": "seomun_q5.png",
+  "pic_w": "65%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "28°",
+   "29°",
+   "30°",
+   "31°",
+   "32°"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D8",
+  "stem": "정오각형 ABCDE에서 ∠BFC의 크기는?",
+  "pts": 4,
+  "pic": "dogok_q8.png",
+  "pic_w": "45%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "70°",
+   "72°",
+   "75°",
+   "78°",
+   "80°"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S6",
+  "stem": "그림과 같이 정팔각형의 두 변 AB와 BD를 각각 한 변으로 하는 정삼각형 ABC와 정오각형 BDEFG가 있다. ∠BCG의 크기는?",
+  "pts": 4,
+  "pic": "seomun_q6.png",
+  "pic_w": "60%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "61°",
+   "61.5°",
+   "62°",
+   "62.5°",
+   "63°"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D9",
+  "stem": "그림과 같이 변의 길이가 모두 같은 정십각형과 정육각형과 정사각형이 한 꼭짓점에서 만날 때, ∠<i class=\"mv\">x</i>의 크기를 구하면?",
+  "pts": 4,
+  "pic": "dogok_q9.png",
+  "pic_w": "60%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "5°",
+   "6°",
+   "8°",
+   "10°",
+   "11°"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S8",
+  "stem": "원 O에서 선분 AC는 원 O의 지름이고 <span class=\"ov\">OD</span> // <span class=\"ov\">BC</span>, 호 CD = 4 cm일 때, 호 AB의 길이는?",
+  "pts": 4,
+  "pic": "seomun_q8.png",
+  "pic_w": "50%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "6 cm",
+   "8 cm",
+   "10 cm",
+   "12 cm",
+   "16 cm"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D10",
+  "stem": "그림의 원 O에서 <span class=\"ov\">OC</span> // <span class=\"ov\">AB</span>이고 직선 DB는 원의 중심 점 O를 지나는 할선이다. ∠COB = 50°, 호 BC = 15 cm일 때, 다음 중 옳은 것은?",
+  "pts": 4,
+  "pic": "dogok_q10.png",
+  "pic_w": "50%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "∠OAB = 70°",
+   "<span class=\"ov\">AB</span> = 22 cm",
+   "호 DA = 25 cm",
+   "호 AB = 24 cm",
+   "∠DOA = 110°"
+  ],
+  "cols": 2,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S9",
+  "stem": "그림과 같이 원 O에서 ∠AED = 35°이고, 삼각형 OAB는 정삼각형이다. 호 BC = 15 cm일 때, 호 AD의 길이는?",
+  "pts": 5,
+  "pic": "seomun_q9.png",
+  "pic_w": "65%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "<span class=\"fr\"><span>50</span><span>19</span></span> cm",
+   "<span class=\"fr\"><span>55</span><span>19</span></span> cm",
+   "<span class=\"fr\"><span>60</span><span>19</span></span> cm",
+   "<span class=\"fr\"><span>70</span><span>19</span></span> cm",
+   "<span class=\"fr\"><span>75</span><span>19</span></span> cm"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S10",
+  "stem": "그림과 같이 한 변의 길이가 6 cm인 정육각형 ABCDEF에서 세 변 FE, AF, BA의 연장선을 각각 긋고, 꼭짓점 E, F, A를 중심으로 차례로 부채꼴 DEG, GFH, HAI를 그린 것이다. 색칠한 부분의 넓이를 구하면?",
+  "pts": 4,
+  "pic": "seomun_q10.png",
+  "pic_w": "60%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "76π cm²",
+   "80π cm²",
+   "84π cm²",
+   "88π cm²",
+   "92π cm²"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D13",
+  "stem": "그림과 같이 ∠A가 직각인 △ABC가 있다. 각 변을 지름으로 하는 반원을 그렸을 때, 색칠한 부분의 넓이는?",
+  "pts": 4,
+  "pic": "dogok_q13.png",
+  "pic_w": "55%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "24 cm²",
+   "24π cm²",
+   "30 cm²",
+   "30π cm²",
+   "40π cm²"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S11",
+  "stem": "그림과 같이 반지름의 길이가 4 cm인 작은 원 7개가 큰 원 1개 안에 꼭 맞게 들어 있다. 색칠한 부분의 넓이를 구하면?",
+  "pts": 5,
+  "pic": "seomun_q11.png",
+  "pic_w": "50%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "<span class=\"fr\"><span>37</span><span>3</span></span>π cm²",
+   "<span class=\"fr\"><span>38</span><span>3</span></span>π cm²",
+   "13π cm²",
+   "<span class=\"fr\"><span>40</span><span>3</span></span>π cm²",
+   "<span class=\"fr\"><span>41</span><span>3</span></span>π cm²"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D12",
+  "stem": "그림과 같이 반지름의 길이가 4 cm인 반원이 있다. 반원의 지름이 직선과 평행한 상태에서 직선 위에 미끄러지지 않게 한 바퀴 굴릴 때, 원의 중심 점 O가 움직인 거리를 구하면?",
+  "pts": 4,
+  "pic": "dogok_q12.png",
+  "pic_w": "90%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "8 cm",
+   "4π cm",
+   "(4π+8) cm",
+   "8π cm",
+   "(8π+8) cm"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D15",
+  "stem": "&lt;조건&gt;을 모두 만족시키는 다면체의 꼭짓점의 개수를 <i class=\"mv\">a</i>, 모서리의 개수를 <i class=\"mv\">b</i>라 할 때, <i class=\"mv\">a</i>+<i class=\"mv\">b</i>의 값은?",
+  "pts": 4,
+  "pic": null,
+  "pic_w": "70%",
+  "bogi": null,
+  "bx": [
+   "&lt;조건&gt;",
+   "• 한 밑면의 내각의 크기의 합이 1800°이다.",
+   "• 두 밑면이 서로 평행하다.",
+   "• 옆면의 모양은 사다리꼴이다."
+  ],
+  "opts": [
+   "55",
+   "60",
+   "65",
+   "70",
+   "80"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S12",
+  "stem": "&lt;보기&gt;에서 옳은 것의 개수는?",
+  "pts": 4,
+  "pic": null,
+  "pic_w": "70%",
+  "bogi": [
+   "ㄱ. 정다면체의 면의 모양은 정삼각형, 정사각형, 정오각형뿐이다.",
+   "ㄴ. 한 꼭짓점에 모인 면의 개수가 가장 많은 정다면체는 정이십면체이다.",
+   "ㄷ. 정팔면체는 한 꼭짓점에 모인 모서리의 개수와 한 꼭짓점에 모인 면의 개수의 합은 8이다.",
+   "ㄹ. 정십이면체, 정이십면체의 모서리의 개수는 같다.",
+   "ㅁ. 정팔면체는 정사각뿔 두 개를 붙여 만들 수 있다."
+  ],
+  "bx": null,
+  "opts": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S14",
+  "stem": "그림의 전개도로 정육면체와 정팔면체를 만들 때, 두 다면체에서의 선분 BC와 겹치는 모서리를 각각 구하면?",
+  "pts": 5,
+  "pic": "seomun_q14.png",
+  "pic_w": "95%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "정육면체: <span class=\"ov\">IJ</span>, 정팔면체: <span class=\"ov\">HI</span>",
+   "정육면체: <span class=\"ov\">FG</span>, 정팔면체: <span class=\"ov\">EF</span>",
+   "정육면체: <span class=\"ov\">IJ</span>, 정팔면체: <span class=\"ov\">EF</span>",
+   "정육면체: <span class=\"ov\">IH</span>, 정팔면체: <span class=\"ov\">GH</span>",
+   "정육면체: <span class=\"ov\">IJ</span>, 정팔면체: <span class=\"ov\">GH</span>"
+  ],
+  "cols": 1,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S17",
+  "stem": "그림과 같이 직선 <i class=\"mv\">l</i>에서 3 cm만큼 떨어진 곳에 반지름의 길이가 4 cm인 원이 있다. 이 원을 직선 <i class=\"mv\">l</i>을 회전축으로 하여 한 바퀴 회전시켰을 때 생기는 회전체를 원의 중심 O를 지나면서 회전축에 수직인 평면으로 자른 단면의 넓이는?",
+  "pts": 4,
+  "pic": "seomun_q17.png",
+  "pic_w": "50%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "55π cm²",
+   "58π cm²",
+   "91π cm²",
+   "112π cm²",
+   "115π cm²"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S19",
+  "stem": "그림과 같이 합동인 두 직각삼각형의 대응변의 일부를 맞대어 놓았다. 맞대어 놓은 변을 회전축으로 하여 1회전시킬 때 생기는 회전체는?",
+  "pts": 4,
+  "pic": "seomun_q19.png",
+  "pic_w": "24%",
+  "bogi": null,
+  "bx": null,
+  "opts": null,
+  "cols": 3,
+  "opts_img": "seomun_q19_opts.png",
+  "opts_w": "80%"
+ },
+ {
+  "src": "D20",
+  "stem": "그림과 같은 평면도형을 <span class=\"ov\">AB</span>를 회전축으로 하여 1회전 시켜서 만든 도형의 부피를 <i class=\"mv\">a</i>, <span class=\"ov\">DC</span>를 회전축으로 하여 1회전 시켜서 만든 도형의 부피를 <i class=\"mv\">b</i>라고 할 때, <i class=\"mv\">a</i>+<i class=\"mv\">b</i>는?",
+  "pts": 4,
+  "pic": "dogok_q20.png",
+  "pic_w": "40%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "82π cm³",
+   "96π cm³",
+   "100π cm³",
+   "112π cm³",
+   "124π cm³"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D18",
+  "stem": "∠C가 직각인 △ABC를 아래 그림과 같이 직선 <i class=\"mv\">l</i>을 회전축으로 하여 1회전 시킬 때 생기는 회전체의 겉넓이는?",
+  "pts": 5,
+  "pic": "dogok_q18.png",
+  "pic_w": "55%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "48π cm²",
+   "56π cm²",
+   "64π cm²",
+   "72π cm²",
+   "96π cm²"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S16",
+  "stem": "그림과 같은 전개도로 만들어지는 원뿔대의 겉넓이를 구하면?",
+  "pts": 4,
+  "pic": "seomun_q16.png",
+  "pic_w": "50%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "12π cm²",
+   "16π cm²",
+   "17π cm²",
+   "20π cm²",
+   "21π cm²"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D24",
+  "stem": "그림과 같이 밑면이 정사각형인 사각기둥 모양의 용기에 크기가 같은 구 3개가 꼭 맞게 들어 있다. 용기에 물을 가득 채운 후, 구 3개를 모두 꺼냈을 때, 남아 있는 물의 높이는? (단, 용기의 두께는 생각하지 않는다.)",
+  "pts": 4,
+  "pic": "dogok_q24.png",
+  "pic_w": "30%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "(6−π) cm",
+   "(6−2π) cm",
+   "(12−2π) cm",
+   "(12−3π) cm",
+   "(96−16π) cm"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "S21",
+  "stem": "밑면의 지름의 길이가 24 cm인 물병에 일정한 속력으로 물 855π cm³를 채우는 데 19초가 걸렸다. 물이 쏟아지지 않게 입구를 막고 거꾸로 뒤집으면 물병의 빈 공간의 높이가 10 cm가 된다. 물병의 나머지 공간에 물을 가득 채우는 데 걸리는 시간은? (단, 물병의 두께는 무시한다.)",
+  "pts": 4,
+  "pic": "seomun_q21.png",
+  "pic_w": "60%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "16초",
+   "20초",
+   "24초",
+   "28초",
+   "32초"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ },
+ {
+  "src": "D23",
+  "stem": "반지름의 길이가 4 cm인 구 모양의 다크초콜릿과 반지름의 길이가 6 cm인 구 모양의 화이트초콜릿이 있다. 이 초콜릿들을 녹여서 각각 반지름 1 cm의 구 모양의 다크초콜릿과 화이트초콜릿을 만들어 선물 포장을 하려고 한다. 각 선물 상자에 같은 개수의 다크초콜릿과 화이트초콜릿을 담아 포장하려면 만들 수 있는 선물 상자의 최대 개수는?",
+  "pts": 4,
+  "pic": null,
+  "pic_w": "70%",
+  "bogi": null,
+  "bx": null,
+  "opts": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "cols": 3,
+  "opts_img": null,
+  "opts_w": "95%"
+ }
+]
