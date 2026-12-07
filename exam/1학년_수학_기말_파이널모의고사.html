@@ -40,7 +40,7 @@
   .notice { font-family: 'NanumMyeongjo', serif; font-weight: 800; font-size: 10.6pt; margin: 6.5mm 0 8mm; padding-left: 5.2mm; text-indent: -5.2mm; line-height: 1.75; text-align: justify; letter-spacing: 0.6px; }
 
   /* 문항 */
-  .col > .q { margin-bottom: 10mm; }
+  .col > .q { margin-bottom: 14mm; }
   .stem { padding-left: 4.6mm; text-indent: -4.6mm; margin-bottom: 1.8mm; text-align: justify; }
   .bx p, .bogi p, .opts.c1 > div, .tl > div { text-align: justify; }
   .stem b.no { font-weight: 700; }
@@ -100,19 +100,19 @@
   <div class="opts"><div>① ㄱ, ㄴ, ㄷ</div><div>② ㄱ, ㄴ, ㄹ</div><div>③ ㄴ, ㄷ, ㄹ</div><div>④ ㄴ, ㄷ, ㅁ</div><div>⑤ ㄷ, ㄹ, ㅁ</div></div>
 </div>
 <div class="q">
-  <div class="stem"><b class="no">2.</b> 그림과 같이 강에 의해 (A), (B), (C), (D), (E), (F)의 여섯 구역으로 나누어진 지역이 있다. 서로 다른 두 구역을 직접 연결하는 도로를 각각 하나씩 건설하려고 한다. 이때 건설해야 하는 도로는 모두 몇 개인가? <span class="pt">(4점)</span></div>
+  <div class="stem"><b class="no">2.</b> 정오각형 ABCDE에서 ∠BFC의 크기는? <span class="pt">(4점)</span></div>
+  <div class="pic"><img src="img/m2/dogok_q8.png" style="width:45%"></div>
+  <div class="opts"><div>① 70°</div><div>② 72°</div><div>③ 75°</div><div>④ 78°</div><div>⑤ 80°</div></div>
+</div>
+<div class="q">
+  <div class="stem"><b class="no">3.</b> 그림과 같이 강에 의해 (A), (B), (C), (D), (E), (F)의 여섯 구역으로 나누어진 지역이 있다. 서로 다른 두 구역을 직접 연결하는 도로를 각각 하나씩 건설하려고 한다. 이때 건설해야 하는 도로는 모두 몇 개인가? <span class="pt">(4점)</span></div>
   <div class="pic"><img src="img/m2/dogok_q6.png" style="width:55%"></div>
   <div class="opts"><div>① 9개</div><div>② 12개</div><div>③ 15개</div><div>④ 16개</div><div>⑤ 18개</div></div>
 </div>
 <div class="q">
-  <div class="stem"><b class="no">3.</b> 그림에서 ∠BAD = 133°, ∠DCF = 77°이고 ∠ABE = ∠EBC, ∠ADF = ∠FDC일 때, ∠BEF의 크기는? <span class="pt">(4점)</span></div>
+  <div class="stem"><b class="no">4.</b> 그림에서 ∠BAD = 133°, ∠DCF = 77°이고 ∠ABE = ∠EBC, ∠ADF = ∠FDC일 때, ∠BEF의 크기는? <span class="pt">(4점)</span></div>
   <div class="pic"><img src="img/m2/seomun_q5.png" style="width:65%"></div>
   <div class="opts"><div>① 28°</div><div>② 29°</div><div>③ 30°</div><div>④ 31°</div><div>⑤ 32°</div></div>
-</div>
-<div class="q">
-  <div class="stem"><b class="no">4.</b> 정오각형 ABCDE에서 ∠BFC의 크기는? <span class="pt">(4점)</span></div>
-  <div class="pic"><img src="img/m2/dogok_q8.png" style="width:45%"></div>
-  <div class="opts"><div>① 70°</div><div>② 72°</div><div>③ 75°</div><div>④ 78°</div><div>⑤ 80°</div></div>
 </div>
 <div class="q">
   <div class="stem"><b class="no">5.</b> 그림과 같이 정팔각형의 두 변 AB와 BD를 각각 한 변으로 하는 정삼각형 ABC와 정오각형 BDEFG가 있다. ∠BCG의 크기는? <span class="pt">(4점)</span></div>
@@ -225,8 +225,8 @@
 
 <script>
 const SCHOOL = '목일중학교';
-const FILL = 0.97;   // 단 하나를 이 비율 이상 채우지 않음
-const MAXQ = 3;      // 한 단에 최대 문항 수
+const FILL = 0.74;   // 단 하나를 이 비율 이상 채우지 않음
+const MAXQ = 2;      // 한 단에 최대 문항 수
 function makePage(n, first) {
   const p = document.createElement('div');
   p.className = 'page' + (first ? ' first' : '');
@@ -260,6 +260,7 @@ function layout() {
   const fits = (col) => used(col) <= col.clientHeight * FILL && col.querySelectorAll('.q').length <= MAXQ;
   for (const b of blocks) {
     if (b.classList.contains('end') && ci === 0) ci = 1;
+    if (b.querySelector && b.querySelector('.no') && b.querySelector('.no').textContent === '24.' && n < 8) { n += 1; page = makePage(n, false); cols = page.querySelectorAll('.col'); ci = 0; }
     while (true) {
       const col = cols[ci];
       col.appendChild(b);

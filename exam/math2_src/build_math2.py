@@ -36,8 +36,8 @@ s = s.replace('<title>1학년 사회 파이널 모의고사 1회</title>', '<tit
 s = s.replace('<div class="title">사회과<br><span class="t2">파이널 모의고사 1회</span></div>',
               '<div class="title">수학과<br><span class="t2" style="font-size:85%;letter-spacing:-0.5px">기말 파이널 모의고사</span></div>')
 s = s.replace('10월&nbsp;&nbsp;3일(토)&nbsp;&nbsp;&nbsp;1교시', '12월&nbsp;&nbsp;7일(월)&nbsp;&nbsp;&nbsp;2교시')
-s = (s.replace('과목코드(03)', '과목코드(04)').replace('const MAXQ = 3;', 'const MAXQ = 3;').replace('const FILL = 1.0;', 'const FILL = 0.97;')
-     .replace('.col > .q { margin-bottom: 7mm; }', '.col > .q { margin-bottom: 10mm; }')
+s = (s.replace('과목코드(03)', '과목코드(04)').replace('const MAXQ = 3;', 'const MAXQ = 2;').replace('const FILL = 1.0;', 'const FILL = 0.74;')
+     .replace('.col > .q { margin-bottom: 7mm; }', '.col > .q { margin-bottom: 14mm; }')
      .replace('font-size: 10pt; line-height: 1.62;', 'font-size: 10.4pt; line-height: 1.68;'))
 s = s.replace('<span class="l1">(1)학년 (사회)과목</span>', '<span class="l1">(1)학년 (수학)과목</span>')
 s = re.sub(r'<tr><td rowspan="2">선택형</td>.*?<td>계</td><td>\d+문항</td><td>100점</td></tr>',
@@ -63,7 +63,7 @@ s = s.replace("document.getElementById('pool').remove();", """document.querySele
     rest.forEach(q => { q.style.marginTop = (parseFloat(getComputedStyle(q).marginTop) + g) + 'px'; });
   });
   document.getElementById('pool').remove();""")
-s = s.replace('for (const b of blocks) {', "for (const b of blocks) {\n    if (b.classList.contains('end') && ci === 0) ci = 1;", 1)
+s = s.replace('for (const b of blocks) {', "for (const b of blocks) {\n    if (b.classList.contains('end') && ci === 0) ci = 1;\n    if (b.querySelector && b.querySelector('.no') && b.querySelector('.no').textContent === '24.' && n < 8) { n += 1; page = makePage(n, false); cols = page.querySelectorAll('.col'); ci = 0; }", 1)
 assert '수학과' in s and f'{n4}문항x4점' in s
 open(EXAM + '1학년_수학_기말_파이널모의고사.html', 'w', encoding='utf-8').write(s)
 print('ok', N, n4, n5)
