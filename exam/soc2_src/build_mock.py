@@ -41,6 +41,7 @@ def q_html(no, it):
 src = open(EXAM + '1학년_사회_파이널모의고사_1회.html', encoding='utf-8').read()
 a = src.index('<div id="pool">') + len('<div id="pool">'); b = src.index('<div class="end" id="endblock">')
 s = src[:a] + '\n' + '\n'.join(q_html(i + 1, it) for i, it in enumerate(items)) + '\n\n' + src[b:]
+s = s.replace('const MAXQ = 3;', 'const MAXQ = 4;')
 s = s.replace('<title>1학년 사회 파이널 모의고사 1회</title>', f'<title>1학년 사회 {NAME}</title>')
 s = s.replace('<span class="t2">파이널 모의고사 1회</span>', f'<span class="t2" style="font-size:85%;letter-spacing:-0.5px">{NAME}</span>')
 s = s.replace('10월&nbsp;&nbsp;3일(토)', '12월&nbsp;&nbsp;7일(월)')
