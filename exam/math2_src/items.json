@@ -344,13 +344,20 @@
   "stem": "그림과 같이 합동인 두 직각삼각형의 대응변의 일부를 맞대어 놓았다. 맞대어 놓은 변을 회전축으로 하여 1회전시킬 때 생기는 회전체는?",
   "pts": 4,
   "pic": "seomun_q19.png",
-  "pic_w": "24%",
+  "pic_w": "30%",
   "bogi": null,
   "bx": null,
   "opts": null,
   "cols": 3,
-  "opts_img": "seomun_q19_opts.png",
-  "opts_w": "80%"
+  "opts_img": null,
+  "opts_w": "80%",
+  "opts_imgs": [
+   "q19o1.png",
+   "q19o2.png",
+   "q19o3.png",
+   "q19o4.png",
+   "q19o5.png"
+  ]
  },
  {
   "src": "D20",

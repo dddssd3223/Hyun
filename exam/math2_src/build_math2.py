@@ -17,7 +17,9 @@ def body(it):
         o.append('<div class="bx">' + ''.join(f'<p>{p}</p>' for p in it['bx']) + '</div>')
     if it.get('bogi'):
         o.append('<div class="bogi">' + ''.join(f'<p>{p}</p>' for p in it['bogi']) + '</div>')
-    if it.get('opts_img'):
+    if it.get('opts_imgs'):
+        o.append('<div class="oimg">' + ''.join(f'<div><img src="img/m2/{f}"></div>' for f in it['opts_imgs']) + '</div>')
+    elif it.get('opts_img'):
         o.append(f'<div class="pic"><img src="img/m2/{it["opts_img"]}" style="width:{it.get("opts_w", "95%")}"></div>')
     elif it.get('opts'):
         cls = {1: 'opts c1', 2: 'opts c2', 3: 'opts', 5: 'opts c5'}[it.get('cols', 3)]
@@ -50,6 +52,8 @@ css = '''
   .fr, .fr > span { text-indent: 0; padding-left: 0; }
   .fr > span:first-child { border-bottom: 1px solid #000; padding: 0 2px; }
   .page.first .col.r { padding-top: 4mm; }
+  .oimg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 2mm; margin-top: 2mm; align-items: end; justify-items: center; }
+  .oimg img { width: 24mm; }
 '''
 s = s.replace('</style>', css + '</style>', 1)
 s = s.replace("document.getElementById('pool').remove();", """document.querySelectorAll('.col').forEach(col => {
